@@ -13,5 +13,10 @@ output is   .db
 
 >juptyter notebook
 copy URL to IP address
+  
+https://localhost:8888/?token=8281471588925a4ddbddeb597d835e5c5bbd7f73c3c17cd3
+edit in browser to 
+
+https://35.161.250.249:8888/?token=8281471588925a4ddbddeb597d835e5c5bbd7f73c3c17cd3
 
 
