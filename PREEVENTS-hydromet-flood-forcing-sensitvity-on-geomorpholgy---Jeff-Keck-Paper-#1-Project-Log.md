@@ -1,7 +1,46 @@
 ## 5/15/18 Meeting Summary
 
-Attending: 
+Attending: Jeff, Erkan, Jessica, Christina, Guillaume
 
 Summary: 
+1st study proposal
+
+Sensitivity of modeled sediment forcing thresholds to temporal precision of gridded precipitation inputs
+
+Objective
+Evaluate how temporal resolution of precipitation data affects modeled sediment production and transport rates relative to several assumed soil conditions and two storm types
+
+Methods
+
+1.	Organize PNNL hourly WRF data set that includes the November, 2006 atmospheric river flood into a hourly, 3 hour and daily time series
+2.	Create a time series of forcing data that represents a summer convective storm system and organize into hourly, 3 hour and daily time series
+3.	Prepare 2 or 3 sets of soil conditions 
+4.	Run DHSVM on the Sauk watershed using the forcing data sets and different soil conditions. For each run create the following output: 
+
+Hillslope
+Map of watershed shaded by duration that depth to water table exceeds some threshold
+Slope vs Area plot of watershed; points that depth to water table exceeds threshold are shaded
+
+Channel
+Map of channel network shaded according to
+	Storm hydrograph duration and symmetry
+	Unsteadiness parameter
+	Basal shear stress
+Stream power
+
+Results
+Describe dependence (or lack of dependence) of modeled hillslope and channel sediment transport rates on temporal resolution of precipitation data relative to soil thickness and storm type (AR vs convective storm)
+
+	 
+Next steps:
+See link: https://github.com/Freshwater-Initiative/pyDHSVM/issues/8
+
+
+2nd study proposal
+
+Sensitivity of modeled sediment forcing thresholds to the spatial precision of gridded precipitation inputs
+
+Examine DHSVM modeled depth to water table and flow using several different gridded precipitation data sets including the Livneh et al., 2013 data and several WRF data sets.
+
 
 Issues Created:[Designing maps for gridded precip effect on forcing thresholds](https://github.com/Freshwater-Initiative/pyDHSVM/issues/8)
