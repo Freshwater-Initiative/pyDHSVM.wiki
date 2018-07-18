@@ -9,7 +9,15 @@ Updated [Mapping Issue](https://github.com/Freshwater-Initiative/pyDHSVM/issues/
 ## 7/18/18 Meeting Summary
 Attending: Jeff, Jessica
 
-[Jeff, To Do]
+Assigned following tasks for next (7/30/18) meeting
+   - make cdf of each flow metric (hydrograph slope, peak and duration) for 6 month and 10 year model runs for each forcing data temporal resolution (1hr, 3hr, 6hr, 12hr, 214hr)
+   - For each forcing data, compare value of 75th and 95th percentile flow metrics. Does temporal resolution of forcing data affect interpretation of how modeled flow is expected to affect sediment transport?
+   - Does difference in model ouput change by season? 
+   - Specific, extreme storm events?
+Compare differences in WRF data sets
+   - Use OGH accumulated precip functgion
+   - Add tool for reading PNNL WRF run
+
 
 ## June 2018 Meetings 
 Attending: Jeff, Christina
