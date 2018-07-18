@@ -1,9 +1,9 @@
 ## 7/18/18 Meeting Summary
 Attending: Jeff, Christina
 
-Discussed changes to Hyak batch submission. 
+Discussed changes to Hyak batch submission - new issue will be needed for understanding how to run DHSVM on new Hyak batch system. 
 
-Questions and updates on [Mapping Issue](https://github.com/Freshwater-Initiative/pyDHSVM/issues/8)
+Updated [Mapping Issue](https://github.com/Freshwater-Initiative/pyDHSVM/issues/8) by breaking down scripts for postprocessing into beginner, advanced, and more advanced steps for converting multiple folders of model outputs for multiple model variables into ascii formats. 
 
 
 ## 7/18/18 Meeting Summary
