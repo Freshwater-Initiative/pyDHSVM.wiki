@@ -1,3 +1,21 @@
+## 7/18/18 Meeting Summary
+Attending: Jeff, Christina
+
+Discussed changes to Hyak batch submission. 
+
+Questions and updates on [Mapping Issue](https://github.com/Freshwater-Initiative/pyDHSVM/issues/8)
+
+
+## 7/18/18 Meeting Summary
+Attending: Jeff, Jessica
+
+[Jeff, To Do]
+
+## June 2018 Meetings 
+Attending: Jeff, Christina
+Code and processing steps shared and described. 
+See Issue updates on https://github.com/Freshwater-Initiative/pyDHSVM/issues/8
+
 ## 5/15/18 Meeting Summary
 
 Attending: Jeff, Erkan, Jessica, Christina, Guillaume
