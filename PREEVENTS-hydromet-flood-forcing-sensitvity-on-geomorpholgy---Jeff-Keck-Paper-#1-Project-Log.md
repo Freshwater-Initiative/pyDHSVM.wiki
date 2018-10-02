@@ -92,4 +92,4 @@ Next Steps
 
 (4) Change scale of CDF, improve titles and units, overall documentation of what's plotted
 
-(4) Add contours to plots of depth to water table, plot depth to water table, not just difference in depth to water table.
+(5) Add contours to plots of depth to water table, plot depth to water table, not just difference in depth to water table.
