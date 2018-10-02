@@ -74,6 +74,7 @@ Issues Created:[Designing maps for gridded precip effect on forcing thresholds](
 ## 10/02/18 Meeting Summary
 
 Discussed: 
+
 (1) new python tools for downloading PNNL 2018 WRF data
 
 (2) determining the weighted average of accumulated precip in basin with python
@@ -84,6 +85,7 @@ Discussed:
 
 
 Next Steps
+
 (1) Visualize downloaded PNNL data using python OGH functions
 
 (2) Improve approximation of annual precip in basin with OGH grid_clim_dict function by using only points in basin. Check result against weighted average manually computed using ArcGIS tools.
