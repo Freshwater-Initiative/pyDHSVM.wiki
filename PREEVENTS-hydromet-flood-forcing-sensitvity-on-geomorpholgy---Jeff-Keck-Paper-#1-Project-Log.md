@@ -75,13 +75,21 @@ Issues Created:[Designing maps for gridded precip effect on forcing thresholds](
 
 Discussed: 
 (1) new python tools for downloading PNNL 2018 WRF data
+
 (2) determining the weighted average of accumulated precip in basin with python
+
 (3) CDF of baseflow at beginning of storm and CDF of storm volume
+
 (4) Plots of depth to watertable
+
 
 Next Steps
 (1) Visualize downloaded PNNL data using python OGH functions
+
 (2) Improve approximation of annual precip in basin with OGH grid_clim_dict function by using only points in basin. Check result against weighted average manually computed using ArcGIS tools.
+
 (3) Fix how end of storm is selected and how K coefficient is determined in MATLAB script
+
 (4) Change scale of CDF, improve titles and units, overall documentation of what's plotted
+
 (4) Add contours to plots of depth to water table, plot depth to water table, not just difference in depth to water table.
