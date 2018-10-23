@@ -1,15 +1,15 @@
 ## 10/22/18, 10/23/18 Meeting Summary
 
-Discussed
+Discussed:
 
- (1) Method for defining spatial extent of PNNL data using indice in OGH functions
+ (1) Method for defining spatial extent used to crop PNNL data from indices in OGH functions
 
- (2) Weighted average less than one percent different from average of average of points in basin
+ (2) Annual accumulated precip basin computed using weighted average differs by less than one percent from value computed using average of grid cells in basin
 
  (3) Late 90's runoff is 10 to 30 percent of Livneh and Salathe(NCEP-forced WRF simulation) dataset
 
  
-Next Steps
+Next Steps:
 
  (1) Find references for ET to compare against observations and gridded climate data
 
