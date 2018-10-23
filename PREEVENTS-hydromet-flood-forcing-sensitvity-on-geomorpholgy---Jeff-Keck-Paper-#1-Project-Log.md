@@ -6,7 +6,7 @@ Discussed:
 
  (2) Annual accumulated precip in basin computed using weighted average differs by less than one percent from value computed using average of grid cells in basin
 
- (3) Late 90's runoff is 10 to 30 percent of Livneh and Salathe(NCEP-forced WRF simulation) dataset
+ (3) Late 90's runoff is 10 to 30 percent less than precip in Livneh and Salathe(NCEP-forced WRF simulation) datasets
 
  
 Next Steps:
