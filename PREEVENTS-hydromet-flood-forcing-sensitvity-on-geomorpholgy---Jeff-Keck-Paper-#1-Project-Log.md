@@ -1,3 +1,23 @@
+## 10/22/18, 10/23/18 Meeting Summary
+
+Discussed
+
+ (1) Method for defining spatial extent of PNNL data using indicie in OGH functions
+
+ (2) Weighted average less than one percent different from average of average of points in basin
+
+ (3) Late 90's runoff is 10 to 30 percent of Livneh and Salathe(NCEP-forced WRF simulation) dataset
+
+ 
+Next Steps
+
+ (1) Find references for ET to compare against observations and gridded climate data
+
+ (2) Finish modifying OGH and OXL functions to be compatible with PNNL netCDF files
+
+ (3) Compare distribution of precipitation and temperature with elevation for Livneh, Salathe and PNNL datasets  
+
+
 ## 10/02/18 Meeting Summary
 
 Discussed: 
