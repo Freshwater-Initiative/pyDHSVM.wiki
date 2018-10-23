@@ -2,7 +2,7 @@
 
 Discussed
 
- (1) Method for defining spatial extent of PNNL data using indicie in OGH functions
+ (1) Method for defining spatial extent of PNNL data using indice in OGH functions
 
  (2) Weighted average less than one percent different from average of average of points in basin
 
