@@ -1,3 +1,24 @@
+## 11/01/18 Meeting Summary
+
+Discussed:
+
+ (1) Comparison of vertical and spatial distribution of accumulated precipitation in Sauk based on PNNL 2018, Livneh and Salathe datasets 
+
+ (2) Methods from past studies that can be used for structuring comparison of different gridded datasets
+
+Next Steps
+
+  (1) Review Currier et al, 2017 for methods for determing liquid and solid component of precipitation
+
+  (2) Review Henn et al, 2018, Nicoleta et al., 2012, 2013 paper for method for estimating PET
+
+  (3) Compare potential ET and observed (gridded dataset P- observed R) ET for Sauk for 1981 to 2010 using water year
+
+  (4) Compare Budyko of each data set
+ 
+  (5) Begin working on preparing plot of differences in spatial distribution of precipitation datasets relative to mean value: need to resample datasets to a single grid system
+
+
 ## 10/22/18, 10/23/18 Meeting Summary
 
 Discussed:
