@@ -2,9 +2,9 @@
 
 Discussed:
 
-Use regression equations from Nicoleta et al., 2012 to compute PET, compare to PET from VIC output
+Use regression equations from Nicoleta et al., 2012 to compute PET, compare to PET from VIC output and Priestly Taylor estimate
 
-Importance of water year water year
+Importance of water year
 
 Next steps:
 
