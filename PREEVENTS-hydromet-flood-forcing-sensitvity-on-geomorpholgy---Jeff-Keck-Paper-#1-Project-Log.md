@@ -1,3 +1,21 @@
+## 11/04/06 Meeting Summary
+
+Discussed:
+
+Use regression equations from Nicoleta et al., 2012 to compute PET, compare to PET from VIC output
+
+Importance of water year water year
+
+Next steps:
+
+(1) Add water year version of gridclimdict to OGH (or short term use own script to summarize Livneh 2013 and Salath 2014 data)
+
+(2) Finaize 1989 to 2009 plot of mean annual precip in Sauk watershed for Livneh, Salathe and PNNL data with plots of PET from regression equation and VIC output
+
+(3) Create Budyko plots with updated estimate of PET
+
+(4) prepare plot of single storm, talk to Ryan to confirm methods described in Currier et al., 2017 for separating solid and liquid precip
+
 ## 11/01/18 Meeting Summary
 
 Discussed:
