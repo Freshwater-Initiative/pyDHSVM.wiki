@@ -3,13 +3,13 @@ Discussed:
 
 Bias correction of Salthe WRF, listing grid dimensions in same unit
 
-Study scope - Use a nested study, rather than a single large basin, - Add a small basin, such as Thunder Creek and Basin east of divide
+Study scope - Use a nested study, rather than a single large basin - Add a small basin, such as Thunder Creek and Basin east of divide
 
 To Do:
 
-(1) Select best PET to evaluate water balance of basin where best PET is derived from data that mostly closely matches observations
+(1) Select best PET to evaluate water balance of basin where best PET is computed from from dataset that mostly closely matches observations
 
-(2) Also use observations to aid in logic behind which dataset is ruled out
+(2) Also use observations to aid in deciding which dataset to rule out
 
 (3) Use Cristea et al., 2012 regression equation approximation of P-M PET to avoid using Tmin and Tmax
 
