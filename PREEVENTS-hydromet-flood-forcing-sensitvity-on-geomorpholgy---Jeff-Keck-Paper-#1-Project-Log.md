@@ -1,3 +1,24 @@
+## 11/13/18 Meeting Summary
+Discussed:
+
+Bias correction of Salthe WRF, listing grid dimensions in same unit
+
+Study scope - Use a nested study, rather than a single large basin, - Add a small basin, such as Thunder Creek and Basin east of divide
+
+To Do:
+
+(1) Select best PET to evaluate water balance of basin where best PET is derived from data that mostly closely matches observations
+
+(2) Also use observations to aid in logic behind which dataset is ruled out
+
+(3) Use Cristea et al., 2012 regression equation approximation of P-M PET to avoid using Tmin and Tmax
+
+(4) Compare a single storm:
+   - Run DHSVM with each of 3 gridded datasets => use mean value and single equivalent grid location or use all grid points in basin
+   - compare input P, T and modeled R and observed R
+
+(5) Maps of spatial distribution of P still needed?
+
 ## 11/06/18 Meeting Summary
 
 Discussed:
