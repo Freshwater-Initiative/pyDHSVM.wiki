@@ -1,12 +1,12 @@
 ## 11/27/18 meeting summary
 
-Discussed
+Discussed:
 
 Livneh 2013, Salathe 2014 and PNNL 2018 temperature min, max and spread relative to observations at 1000 to 2000 m elevation in cascades near Sauk watershed
 
 Problems with physically modeled meteorology dataset surface temperature
 
-All datasets are too cold. Spread of Salthe and PNNL are closer to observations than Livneh
+All datasets are too cold BUT spread of Salthe and PNNL are closer to observations than Livneh and PNNL dataset is warmer than Salathe dataset. Of the three gridded datasets, PNNL may be best.
 
 To Do:
 
@@ -19,6 +19,8 @@ Finalize waterbudget table for 3 data sets
 Consider PRISM temperature time series?
 
 Final temperature time series can be converted to hourly using vic pre-processing method
+
+Physical reasons to select PNNL dataset over Salathe? Ask Guillaume
 
 ## 11/13/18 Meeting Summary
 Discussed:
