@@ -1,7 +1,7 @@
 ## 12/3/18 meeting summary
 
 Discussed:
-The Salthe 2014 and PNNL 2018 WRF datasets are too cold in the late winter and spring months. This problem is especially apparent in the higher elevations. Estimates of high elevation temperature from low elevation stations plus a lapse rate are also too cold. The consistent cold bias is likely due to cold air pockets in the valleys that throw off the lapse rate use to develop the WRF gridded data sets.
+The Salthe 2014 and PNNL 2018 WRF datasets are too cold in the late winter and spring months. This problem is especially apparent in the higher elevations. Estimates of high elevation temperature from low elevation stations plus a lapse rate are also too cold. The consistent cold bias is likely due to cold air pockets in the valleys that throw off the lapse rate used to develop the WRF gridded data sets.
 
 TO DO:
 Understand how Salathe bias corrected dataset was developed.
