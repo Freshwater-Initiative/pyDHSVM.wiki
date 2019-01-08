@@ -2,8 +2,9 @@
 
 Discussed:
 
-How to frame argument that because point temperature data is higher than spatial mean, does that mean spatial mean incorrect? Adding SNOTEL and other observations to increase point sample size and details on aspect and installation of sensors will help validity of argument. 
-DHSVM debugging and preparing intial model state
+Point temperature data is higher than spatial mean, therefore the spatial mean is incorrect? Ad SNOTEL and other observations to increase point sample size and details on aspect and installation of sensors will help validity of this  argument and motivation for examining temperature bias on modeled hydrology. 
+
+DHSVM debugging and preparing initial model state
 
 Presently using ASCE 2005 method to determine daily net long radiation and net short radiation for Salathe and Livneh datasets, consider changing to METCLIM (https://github.com/UW-Hydro/MetSim) and physics.py methods
 
@@ -11,7 +12,7 @@ Tasks:
 
 Fix bugs in forcing data 
 
-Begin learning METCLIM
+Look into METCLIM
 
 ## 12/3/18 meeting summary
 
