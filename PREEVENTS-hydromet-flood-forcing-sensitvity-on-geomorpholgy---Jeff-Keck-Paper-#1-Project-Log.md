@@ -1,4 +1,4 @@
-## 1/9/18
+## 1/9/18 meeting summary
 
 Discussed:
 
