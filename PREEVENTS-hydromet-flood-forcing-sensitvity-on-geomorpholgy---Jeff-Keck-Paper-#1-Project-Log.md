@@ -1,3 +1,24 @@
+## 1/9/18
+
+Discussed
+Motivation for paper 1: recent studies inferring climate change effects on landslide and flood rates that do not account for how temporal resolution and temperature bias of forcing data may affect model results. Possibly only focus on temporal resolution and look at temperature bias affect in second paper.
+
+Develop a conceptual diagram for how temporal resolution of forcing data affects modeled flow and soil water results
+
+Incorporate Solyom and Tucker 2004 and Istanbulluoglu and Bras 2006 into introduction
+
+Tasks:
+
+Send recent papers that do not account for temporal resolution of forcing data
+
+Change CDF plots to exceedance probabilities
+
+Complete analysis for all temporal resolutions of PNNL data
+
+Add sediment volume transported by storm event, consider varying plot for different bed grain sizes
+
+Compute saturated area fraction for each storm event and develop exeedance probability plot
+
 ## 1/7/18 meeting summary
 
 Discussed:
