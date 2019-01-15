@@ -5,6 +5,7 @@ Discussed:
 How to approximate basal shear stress and present it in a way that can be applied to other rivers/grain distributions
 
 Tasks:
+
 Read Tucker and Bras, 2000, Yetemen et al., 2015, Solyom and Tucker, 2004, Istanbulluoglu et al., 2003, Istanbulluoglu and Bra, 2006
 
 Using the uniform precipitation rate do the following: 
