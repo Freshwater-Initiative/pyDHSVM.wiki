@@ -1,8 +1,34 @@
+## 1/14/18 meeting summary
+
+Discussed:
+
+How to approximate basal shear stress and present it in a way that can be applied to other rivers/grain distributions
+
+Tasks:
+Read Tucker and Bras, 2000, Yetemen et al., 2015, Solyom and Tucker, 2004, Istanbulluoglu et al., 2003, Istanbulluoglu and Bra, 2006
+
+Using the uniform precipitation rate do the following: 
+
+For each storm of the ~300 storm events:
+
+compute storm volume, baseflow volume and 
+
+change cdf to exceedance probability plots
+
+compute shear stress using regime relationship, assuming parabolic channel
+
+convert shear stress to non-dimensional form
+
+compute non-demensional sediment transport. 
+
+Once method for present results of uniform precipitation are complete, use all PNNL grid points in basin to finalize the results
+
+
 ## 1/9/18 meeting summary
 
 Discussed:
 
-Motivation for paper 1: recent studies inferring climate change effects on landslide and flood rates that do not account for how temporal resolution and temperature bias of forcing data may affect model results. Possibly only focus on temporal resolution and look at temperature bias affect in second paper.
+Motivation for paper 1: recent studies inferring climate change effects on landslide and flood rates that do not account for how temporal resolution and temperature bias of forcing data may affect model results. Possibly only focus on temporal resolution in first paper; look at temperature bias effect in second paper.
 
 Develop a conceptual diagram for how temporal resolution of forcing data affects modeled flow and soil water results
 
