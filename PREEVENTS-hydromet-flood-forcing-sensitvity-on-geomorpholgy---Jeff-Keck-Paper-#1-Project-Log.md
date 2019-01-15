@@ -53,7 +53,7 @@ Compute saturated area fraction for each storm event and develop exeedance proba
 
 Discussed:
 
-Point temperature data is higher than spatial mean, therefore the spatial mean is incorrect? Ad SNOTEL and other observations to increase point sample size and details on aspect and installation of sensors will help validity of this  argument and motivation for examining temperature bias on modeled hydrology. 
+How to interpret comparison of point observations to grid-meteorology data averages. Add SNOTEL and other observations to increase point sample size and details on aspect and installation of sensors will help validity of this  argument and motivation for examining temperature bias on modeled hydrology. 
 
 DHSVM debugging and preparing initial model state
 
