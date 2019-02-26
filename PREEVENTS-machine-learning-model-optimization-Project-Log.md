@@ -12,7 +12,7 @@
 
 2a. Choose list of parameters that either Kelleher suggests or you have good reason
 2b. Write down table and text describing parameters (1 paragraph).
-2c. Make a version of FAST.py and DREAM.py for your parameters. 
+2c. Make a version of FAST.py and DREAM.py for your parameters. [See this example. Do pull request. Make new versions.](https://github.com/Freshwater-Initiative/pyDHSVM/tree/master/optimization/Scripts)
 
 * Get time period ready
 
