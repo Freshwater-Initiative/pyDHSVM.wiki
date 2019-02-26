@@ -3,6 +3,7 @@
 #### Jeff To Do by March 4 
 
 * Get DHSVM model ready
+
 1a. Make a Hydroshare resource to publish daily and hourly WRF-PNNL data for Sauk. 
 1b. Compare Sauk input parameters to Skagit report parameters
 1c. Run model with full grid of WRF climate forcings.  
