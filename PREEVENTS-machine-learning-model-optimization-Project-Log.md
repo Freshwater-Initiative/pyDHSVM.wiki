@@ -1,3 +1,20 @@
+2/25/2019
+
+#### Jeff To Do by March 4 
+Get DHSVM model ready
+1a. Make a Hydroshare resource to publish daily and hourly WRF-PNNL data for Sauk. 
+1b. Compare Sauk input parameters to Skagit report parameters
+1c. Run model with full grid of WRF climate forcings
+
+Get parameters ready
+2a. Choose list of parameters that either Kelleher suggests or you have good reason
+2b. Write down table and text describing parameters (1 paragraph).
+2c. Make a version of FAST.py and DREAM.py for your parameters. 
+
+Get time period ready
+3a. Plot streamflow distribution. Pick 5 or less years that span to the tails of the full distribution of data.  
+3b. Make plots and write up (1 paragraph) for presenting. 
+
 2/12/2019
 ### List of resources: 
 * Paper Outline: Overleaf.com  https://www.overleaf.com/project/5c608d8a3d92286beaaf796b
@@ -6,7 +23,8 @@
 * Preliminary project work: https://github.com/ChristinaB/Incubating-a-DREAM
 * and preliminary paper outline: https://github.com/ChristinaB/Incubating-a-DREAM/wiki
 * References list: https://github.com/ChristinaB/Incubating-a-DREAM/wiki/References
-* Code for running methods: [Combining artificial and human intelligence to improve mountain flood prediction: Code](https://www.hydroshare.org/resource/7c3416535ab24d4f93b0b94741bb9572/)
+* Code for running methods: [Combining artificial and human intelligence to improve mountain flood prediction: Code to be updated](https://www.hydroshare.org/resource/7c3416535ab24d4f93b0b94741bb9572/)
+* Code for running methods: [Github repo](https://github.com/Freshwater-Initiative/pyDHSVM/blob/master/optimization)
 
 #### Christina  To Do by Feb 28
 1. Update paper tables in to Latex
