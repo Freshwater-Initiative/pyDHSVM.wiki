@@ -5,24 +5,33 @@
 * Get DHSVM model ready
 
 1a. Make a Hydroshare resource to publish daily and hourly WRF-PNNL data for Sauk. 
+
 1b. Compare Sauk input parameters to Skagit report parameters
+
 1c. Run model with full grid of WRF climate forcings.  
 
 * Get parameters ready
 
 2a. Choose list of parameters that either Kelleher suggests or you have good reason
+
 2b. Write down table and text describing parameters (1 paragraph).
+
 2c. Make a version of FAST.py and DREAM.py for your parameters. [See this example. Do pull request. Make new versions.](https://github.com/Freshwater-Initiative/pyDHSVM/tree/master/optimization/Scripts)
 
 * Get time period ready
 
 3a. Plot streamflow distribution. Pick 5 or less years that span to the tails of the full distribution of data.  
+
 3b. Make plots and write up (1 paragraph) for presenting. 
 
 #### Christina and Shiv To Do by March 4 
+
 Size machine for Model run time (from Jeff)
+
 Start FAST 
+
 Run Decision Tree
+
 Run DREAM
 
 
