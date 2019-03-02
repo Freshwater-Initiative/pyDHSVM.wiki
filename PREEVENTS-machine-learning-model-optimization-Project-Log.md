@@ -4,7 +4,7 @@
 
 * Get DHSVM model ready
 
-1a. Make a Hydroshare resource to publish daily and hourly WRF-PNNL data for Sauk. 
+1a. Make a Hydroshare resource to publish daily and hourly WRF-PNNL data for Sauk. - done
 
 1b. Compare Sauk input parameters to Skagit report parameters. [See this Skagit example](https://github.com/Freshwater-Initiative/pyDHSVM/blob/master/Sauk_DHSVM/INPUT.skagit.HYDRO_bclivlow.G)
 
