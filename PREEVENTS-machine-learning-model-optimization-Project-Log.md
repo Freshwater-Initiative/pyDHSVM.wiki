@@ -1,4 +1,20 @@
 2/25/2019
+#### Jeff to Do by March 8
+
+* Finalize preparing DHSVM config files.
+
+1a. Transfer DHSVM files to AMS computer with WGet command
+
+1b. Confirm parameters and parameter range to use in MCMC method
+
+1c. Document justification for parameter range and parameter values
+
+* Run model
+
+2a. Run model for 3 year period with rain-to-snow temp as a parameter
+
+2b. Run model for 3 month period that has no snow, turn off rain-to-snow parameter
+
 
 #### Jeff To Do by March 4 
 
