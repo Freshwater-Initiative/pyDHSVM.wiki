@@ -37,9 +37,7 @@ scp -i dhsvm_dream.pem  Sauk_PNNLWRF1hr.zip ubuntu@ec2-34-220-9-103.us-west-2.co
 
 downloading files from_aws
 
-scp -i dhsvm_dream.pem ubuntu@ec2-34-220-9-103.us-west-
-
-2.compute.amazonaws.com:/home/ubuntu/shiv/raw_liv/Input.sauk.dynG.raw_liv.2006flood .
+scp -i dhsvm_dream.pem ubuntu@ec2-34-220-9-103.us-west-2.compute.amazonaws.com:/home/ubuntu/shiv/raw_liv/Input.sauk.dynG.raw_liv.2006flood .
 
 
 sign up at AWS
