@@ -1,3 +1,47 @@
+##Logging into AWS
+
+Access Amazon computer using the following link:
+https://cband.signin.aws.amazon.com/console
+
+AWS password:
+fastdreamcyborg
+
+Change services to EC2
+
+Change location to Oregon
+
+Activate dhsvm_dream_fast instance in not running (right click, select “activate”)
+
+Copy Public DNS location
+
+Change directory to location of dhsvm_dream.pem file
+
+/d/UW_PhD/dhsvm/InstructionsandReferences/calibration
+
+Make dhsvm_dream.pem file read only
+
+chmod 400 dhsvm_dream.pem
+
+activate shell script to control amazon computer
+
+ssh -i dhsvm_dream.pem ubuntu@ computer location
+
+example:
+ssh -i dhsvm_dream.pem ec2-54-202-241-48.us-west-2.compute.amazonaws.com
+
+to log off aws computer: type ‘exit’
+
+writing files to_aws (must log out of aws computer )
+
+scp -i dhsvm_dream.pem  Sauk_PNNLWRF1hr.zip ubuntu@ec2-34-220-9-103.us-west-2.compute.amazonaws.com:
+
+downloading files from_aws
+
+scp -i dhsvm_dream.pem ubuntu@ec2-34-220-9-103.us-west-
+
+2.compute.amazonaws.com:/home/ubuntu/shiv/raw_liv/Input.sauk.dynG.raw_liv.2006flood .
+
+
 sign up at AWS
 email help with ID and budget number
 get .pem key
