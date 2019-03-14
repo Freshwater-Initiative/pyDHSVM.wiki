@@ -3,8 +3,7 @@
 Access Amazon computer using the following link:
 https://cband.signin.aws.amazon.com/console
 
-AWS password:
-fastdreamcyborg
+AWS password:  decrypt from Alg1Alg3IdeaEgg
 
 Change services to EC2
 
