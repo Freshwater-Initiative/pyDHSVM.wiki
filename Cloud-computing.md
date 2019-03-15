@@ -1,6 +1,7 @@
 ##Calibration work on AWS
 
 Run 3 year model and 1 month model runs. How long does a single run take?
+1 month: 0.11 hours
 
 Document what parameter values are fixed, how determined
 
