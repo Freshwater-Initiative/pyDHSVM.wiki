@@ -1,3 +1,18 @@
+##Calibration work on AWS
+
+Run 3 year model and 1 month model runs. How long does a single run take?
+
+Document what parameter values are fixed, how determined
+
+Document assumption used to vary calibration parameters with depth (wilting point, vertical conductivity etc..)
+
+Copy Fast_Run3 to PNNL_3year folder - Change name of output files to indicate period of time modeled
+
+
+
+
+
+
 ##Logging into AWS
 
 Access Amazon computer using the following link:
