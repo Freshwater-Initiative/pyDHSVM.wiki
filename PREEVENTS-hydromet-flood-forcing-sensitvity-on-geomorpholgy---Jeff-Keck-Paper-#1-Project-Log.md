@@ -1,3 +1,19 @@
+## 3/18/19 meeting summary
+
+Discussed:
+Calibration strategy:
+
+1 month calibration: calibrate DHSVM to an early fall, warm rainfall event (no snow) using only soil parameters.
+
+3 year calibration: calibrate DHSVM to 3 years period representative of entire dataset using the snow and rainfall transition parameter and the most sensitive soil parameters. (Or only calibrate using the snow and rainfall parameters?). Literature has snow at 6 deg C for biased data.
+
+Questions:
+Can multiple calibration scripts be running on AWS or only one at a time?
+
+How is WRF downscaling temperature and precipitation?
+
+What grid cell elevation does DHSVM use to downscale from met data? DEM elevation at point or elevation listed in config file OR mean elevation of grid cell?
+
 ## 1/14/18 meeting summary
 
 Discussed:
