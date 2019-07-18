@@ -1,5 +1,5 @@
 ## 7/18/19
-Preliminary figure showing how channel routing parameters affect hydrograph. These tests will be used to determine channel parameters for DHSVM.
+Preliminary calibration runs complete. Now working on determining channel routing parameters and refining calibration script before implementing final calibration runs
 
 
 ## 3/18/19 meeting summary
