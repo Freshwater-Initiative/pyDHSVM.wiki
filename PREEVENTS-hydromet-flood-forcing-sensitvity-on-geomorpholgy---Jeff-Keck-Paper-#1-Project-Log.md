@@ -1,3 +1,7 @@
+## 7/18/19
+Preliminary figure showing how channel routing parameters affect hydrograph. These tests will be used to determine channel parameters for DHSVM.
+
+
 ## 3/18/19 meeting summary
 
 Discussed:
