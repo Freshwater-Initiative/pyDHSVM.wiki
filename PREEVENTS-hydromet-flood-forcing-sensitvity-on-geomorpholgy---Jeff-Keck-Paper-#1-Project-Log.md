@@ -1,7 +1,10 @@
 ## 10/4/19
 Discussed: 
+
 Observed trends in roughness relative to flow
-Best way to code roughness into DHSVM
+
+Best way to code roughness into DHSVM for sediment transport modeling
+
 
 Conclusion:
 Since the empirically derived hydraulic geometry relation adequately models the peak flows and causes only minor attenuation of the flood hydrograph, use the 150 stream classes with nb computed from the hydraulic geometry. Calibrate using the current calibration scheme without including channel roughness in calibration. The attenuation in the larger flood hydrographs at the outlet could be reduced by using a hydraulic geometry relation for the roughness values equal to the mean value of all flows equal to and greater than bankfull flow; however, bankfull flow is generally thought of as transporting the most sediment and control river morphology. Thus, accurate values for bankfull may be the most helpful for sediment transport modeling. 
