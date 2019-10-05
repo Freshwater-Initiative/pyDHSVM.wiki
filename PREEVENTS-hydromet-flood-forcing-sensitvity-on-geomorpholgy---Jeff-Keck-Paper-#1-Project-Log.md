@@ -1,3 +1,13 @@
+## 10/4/19
+Discussed: 
+Observed trends in roughness relative to flow
+Best way to code roughness into DHSVM
+
+Conclusion:
+Since the empirically derived hydraulic geometry relation adequately models the peak flows and causes only minor attenuation of the flood hydrograph, use the 150 stream classes with nb computed from the hydraulic geometry. Calibrate using the current calibration scheme without including channel roughness in calibration. The attenuation in the larger flood hydrographs at the outlet could be reduced by using a hydraulic geometry relation for the roughness values equal to the mean value of all flows equal to and greater than bankfull flow; however, bankfull flow is generally thought of as transporting the most sediment and control river morphology. Thus, accurate values for bankfull may be the most helpful for sediment transport modeling. 
+If there is time, add the coefficients and exponents of the power relation as calibration parameters: the emerpically derived hydraulic geometry likely does not correctly predict roughness in the upper reaches of the basin. By including the coefficient and exponent of the power relation, and evaluating the fit of the power function to the three observations and keeping only those with a sufficiently high correlation coefficient, roughness in the low order streams can be corrected through calibration. This calibration may be part of a study in the best ways to model low flows
+
+
 ## 7/18/19
 Preliminary calibration runs complete. Now working on determining channel routing parameters and refining calibration script before implementing final calibration runs
 
